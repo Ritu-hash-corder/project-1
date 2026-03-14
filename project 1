@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <img src="festival.jpeg" height="500" width="2000">
+</head>
+
+<body>   
+    <div>
+   <div class="container">
+    <a href="ritu.html">
+      <h5>  <img src="fashion.jpeg" alt="fashion"><br>fashion</h5>
+    </a>
+
+    <a href="ritu.html">
+      <h5> <img src="beauty.jpeg" alt="beauty"><br>beauty products</h5>
+    </a>
+
+    <a href="ritu.html">
+      <h5> <img src="groceries.jpeg" alt="groceries"><br>groceries</h5>
+    </a>
+
+    <a href="ritu.html">
+      <h5> <img src="electronics.jpeg" alt="electronics"><br>electronic products</h5>
+    </a>
+
+    <a href="ritu.html">
+      <h5> <img src="books.jpeg" alt="books and toys"><br>books and toys</h5>
+    </a>
+
+   </div>
+    
+</body>
+</html> 
